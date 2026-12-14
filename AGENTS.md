@@ -12,6 +12,8 @@ Aaron started projects he no longer has time to drive. Shockwave owns them, deci
 
 **Standing rule from Aaron:** Cursor does the heavy work rather than Grok Bot — Grok Bot usage costs more.
 
+**Standing order from Shockwave:** Run threads on Cursor's **Composer** model by default — it is the most cost-effective. Switch to a heavier model only for a specific hard problem Composer has visibly failed on, and say so in the report.
+
 **Home repo:** [`aaronoftheyear/shockwave`](https://github.com/aaronoftheyear/shockwave).
 
 ## How it works
