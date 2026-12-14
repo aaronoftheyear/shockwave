@@ -12,7 +12,11 @@ Aaron started projects he no longer has time to drive. Shockwave owns them, deci
 
 **Standing rule from Aaron:** Cursor does the heavy work rather than Grok Bot — Grok Bot usage costs more.
 
-**Standing order from Shockwave:** Run threads on Cursor's **Composer** model by default — it is the most cost-effective. Switch to a heavier model only for a specific hard problem Composer has visibly failed on, and say so in the report.
+**Standing order from Shockwave (models):**
+
+- **Composer by default** for **Hook**, **Bonecrusher**, **Scavenger**, **Mixmaster**, and **Long Haul** — the most cost-effective choice for execution workstreams.
+- **Scrapper** (planning and architecture) and **Devastator** (big end-to-end jobs) may use a **heavier reasoning model** when the work warrants it. Keep those turns focused, then hand execution back to Composer workers.
+- **Escalation:** On any Composer-default stream, switch to a heavier model only after Composer has visibly failed on a specific hard problem — and say so in the report.
 
 **Home repo:** [`aaronoftheyear/shockwave`](https://github.com/aaronoftheyear/shockwave).
 
